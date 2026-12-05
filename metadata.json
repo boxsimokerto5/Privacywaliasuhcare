@@ -1,0 +1,6 @@
+{
+  "name": "Waliasuh Care — Kebijakan Privasi",
+  "description": "Kebijakan Privasi resmi aplikasi Waliasuh Care (com.waliasuhcare.gecckocreator) mengenai pengelolaan, penyimpanan, izin perangkat, keamanan data, dan penghapusan akun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
